@@ -1,0 +1,15 @@
+# Entornos y dependencias
+venv/
+.venv/
+node_modules/
+dist/
+auditoria_ejemplo/
+
+# Variables de entorno y secretos
+.env
+
+# Caché y archivos de sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
